@@ -520,6 +520,53 @@ content: ``},
 
 
 
+
+{
+        id: "bpaper-b3-t6-1.1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ရွတ်ခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
+
+
+
+
+
+{
+        id: "bpaper-b3-t6-1.2", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ဖြစ်ခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
+
+
+
+
+
+{
+        id: "bpaper-b3-t6-1.3", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ပျက်ခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
+
+
+
+
+
+{
+        id: "bpaper-b3-t6-1.4", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အနိစ္စ",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``}
+   
+
+
    {
         id: "bpaper-b3-t6.1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "ကျမ်းကိုး (အကျယ်ပြခြင်း)",
@@ -529,7 +576,49 @@ content: ``},
 content: ``},
 
 
+{
+        id: "bpaper-b3-t6.1-1.1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ရွတ်ခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
 
+
+
+
+
+{
+        id: "bpaper-b3-t6.1-1.2", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ဖြစ်ခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
+
+
+
+
+
+{
+        id: "bpaper-b3-t6.1-1.3", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ပျက်ခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
+
+
+
+
+
+{
+        id: "bpaper-b3-t6.1-1.4", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အနိစ္စ",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``}
 
    {
         id: "bpaper-b3-t7", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
