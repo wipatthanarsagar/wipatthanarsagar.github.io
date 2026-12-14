@@ -1,6 +1,36 @@
-မရှုမှတ်ခင် အခြေခံ သိထားရန်(အကျဉ်းပြခြင်း)
+// 🌟 ptext.js
+export const btextChapters = [
+   
+    
+    {
+        id: "bpaper-1",
+        title: "ဝိပဿနာစကား စာမူ",
+        audio: "", // Archive သို့မဟုတ် Repo လင့်ခ် ထည့်ရန်
+        headerTag: "h1", // h1, h2, h3 ကြိုက်တာ သုံးနိုင်ပါတယ်
+        tocClass: "main-title",
+        content: ``},
+    
+    {
+        id: "bpaper-2",
+        title: "ဝိပဿနာအခြေခံ",
+        audio: "", // Archive သို့မဟုတ် Repo လင့်ခ် ထည့်ရန်
+        headerTag: "h1", // h1, h2, h3 ကြိုက်တာ သုံးနိုင်ပါတယ်
+        tocClass: "main-title",
+        content: ``},
+
+    {
+        id: "bpaper-b3",
+        title: "မရှုမှတ်ခင် အခြေခံ သိထားရန်(အကျဉ်းပြခြင်း)",
+        audio: "", // Archive သို့မဟုတ် Repo လင့်ခ် ထည့်ရန်
+        headerTag: "h1", // h1, h2, h3 ကြိုက်တာ သုံးနိုင်ပါတယ်
+        tocClass: "main-title",
+        content: `
+
+
+
 
 ဒုက္ခသစ္စာ
+
 
 သမုဒယသစ္စာ
 
