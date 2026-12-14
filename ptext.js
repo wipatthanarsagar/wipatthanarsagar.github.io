@@ -639,7 +639,7 @@ content: ``},
         audio: "",
         tocClass: "sub-title",
         headerTag: "h2", 
-content: ``}
+content: ``},
    
 
 
@@ -694,7 +694,7 @@ content: ``},
         audio: "",
         tocClass: "sub-title",
         headerTag: "h2", 
-content: ``}
+content: ``},
 
    {
         id: "bpaper-b3-t7", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
@@ -810,4 +810,5 @@ content: ``},
         tocClass: "sub-title",
         headerTag: "h2", 
 content: ``}
+
    ];
