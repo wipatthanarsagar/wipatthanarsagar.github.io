@@ -381,17 +381,30 @@ color: #ffffff;
 
 /* --- ခလုပ်ဘေးဆွဲ style.css အဆုံး --- */
 
-/* နှိပ်လိုက်ရင် အဝါရောင် ပေါ်ရန် အစ */
+/* နှိပ်လိုက်ရင် အဝါရောင်အဖျော့ ပေါ်ရန် အစ */
 * {
-    -webkit-tap-highlight-color: #C49102 !important;
+    -webkit-tap-highlight-color: rgba(196, 145, 2, 0.16) !important;
 }
 
 *:focus {
-    outline: 2px solid #C49102 !important;
+    outline: 2px solid rgba(196, 145, 2, 0.4) !important;
     outline-offset: 1px;
 }
 
-button:active, a:active {
-    background-color: #C49102 !important;
+button, a {
+    position: relative;
+    overflow: hidden;
 }
-/* နှိပ်လိုက်ရင် အဝါရောင် ပေါ်ရန် အဆုံး */
+
+button:active, a:active {
+    transform: scale(0.98);
+}
+
+button.is-pressed::after, a.is-pressed::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(196, 145, 2, 0.16);
+    pointer-events: none;
+}
+/* နှိပ်လိုက်ရင် အဝါရောင်အဖျော့ ပေါ်ရန် အဆုံး */
