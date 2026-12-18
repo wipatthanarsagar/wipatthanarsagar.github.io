@@ -1,8 +1,8 @@
 'use strict';
 
 // 🌟 text.js နှင့် text1.js ထဲက စာသား Array များကို Import လုပ်ပါတယ်
-import { textChapters } from './text.js';
-import { textChapters1 } from './text1.js';
+import { novelChapters } from './text.js';
+import { novelChapters1 } from './text1.js';
 
 /* == GLOBAL STATE == */
 let currentLineHeight = 2.0;
@@ -24,8 +24,8 @@ function buildSemanticParagraphs() {
     if (tocList) tocList.innerHTML = ''; // မာတိကာအဟောင်းကို ရှင်းထုတ်ခြင်း
 
     // 🌟 ptext.js ကော ptext1.js ကပါ Array များကို စုစည်းပေါင်းစပ်ခြင်း (မရှိခဲ့လျှင်လည်း Error မတက်အောင် ကာကွယ်ထားပါသည်)
-    const chaptersPart1 = typeof textChapters !== 'undefined' ? textChapters : [];
-    const chaptersPart2 = typeof textChapters1 !== 'undefined' ? textChapters1 : [];
+    const chaptersPart1 = typeof novelChapters !== 'undefined' ? textChapters : [];
+    const chaptersPart2 = typeof novelChapters1 !== 'undefined' ? textChapters1 : [];
     const allChapters = [...chaptersPart1, ...chaptersPart2];
     
     allChapters.forEach((chapter) => {
