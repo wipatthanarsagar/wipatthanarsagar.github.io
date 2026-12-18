@@ -1,9 +1,8 @@
 'use strict';
 
-// 🌟 text.js ထဲက အခန်းလိုက် စာသား Array ကို Import လုပ်ပါတယ်
-import { novelChapters } from './text.js';
-// 🌟 အသစ်တိုးလာသော text1.js ထဲက စာသား Array ကိုပါ ထပ်မံ Import လုပ်ပါတယ်
-import { novelChapters1 } from './text1.js';
+// 🌟 ptext.js နှင့် ptext1.js ထဲက စာသား Array များကို Import လုပ်ပါတယ်
+import { ptextChapters } from './text.js';
+import { ptextChapters1 } from './text1.js';
 
 /* == GLOBAL STATE == */
 let currentLineHeight = 2.0;
@@ -24,9 +23,9 @@ function buildSemanticParagraphs() {
 
     if (tocList) tocList.innerHTML = ''; // မာတိကာအဟောင်းကို ရှင်းထုတ်ခြင်း
 
-    // 🌟 text.js ကော text1.js ကပါ Array များကို စုစည်းပေါင်းစပ်ခြင်း (မရှိခဲ့လျှင်လည်း Error မတက်အောင် ကာကွယ်ထားပါသည်)
-    const chaptersPart1 = typeof novelChapters !== 'undefined' ? novelChapters : [];
-    const chaptersPart2 = typeof novelChapters1 !== 'undefined' ? novelChapters1 : [];
+    // 🌟 ptext.js ကော ptext1.js ကပါ Array များကို စုစည်းပေါင်းစပ်ခြင်း (မရှိခဲ့လျှင်လည်း Error မတက်အောင် ကာကွယ်ထားပါသည်)
+    const chaptersPart1 = typeof textChapters !== 'undefined' ? textChapters : [];
+    const chaptersPart2 = typeof textChapters1 !== 'undefined' ? textChapters1 : [];
     const allChapters = [...chaptersPart1, ...chaptersPart2];
     
     allChapters.forEach((chapter) => {
@@ -35,7 +34,7 @@ function buildSemanticParagraphs() {
         section.id = chapter.id;
         section.style.marginBottom = "25px";
 
-        // 🌟 text.js က ပေးလိုက်တဲ့ headerTag (h1, h2, h3) အတိုင်း ယူပါမည်။ မပါရင် h3 လို့ ပုံမှန်အတိုင်း သတ်မှတ်ပါမည်။
+        // 🌟 ptext.js က ပေးလိုက်တဲ့ headerTag (h1, h2, h3) အတိုင်း ယူပါမည်။ မပါရင် h3 လို့ ပုံမှန်အတိုင်း သတ်မှတ်ပါမည်။
         const headerTagName = chapter.headerTag || 'h3'; 
         const headerElement = document.createElement(headerTagName); 
         
@@ -431,6 +430,41 @@ function init() {
     }
     renderWeight();
     
+    /* ===== TEXT ALIGN SYSTEM INIT ===== */
+    const alignLeftBtn = document.getElementById('align-left-btn');
+    const alignJustifyBtn = document.getElementById('align-justify-btn');
+    const savedTextAlign = localStorage.getItem('userTextAlign') || 'left';
+
+    const applyTextAlign = (alignMode) => {
+        if (alignMode === 'justify') {
+            document.body.classList.add('text-align-justify');
+            if (alignLeftBtn) alignLeftBtn.classList.remove('active-preset');
+            if (alignJustifyBtn) alignJustifyBtn.classList.add('active-preset');
+        } else {
+            document.body.classList.remove('text-align-justify');
+            if (alignLeftBtn) alignLeftBtn.classList.add('active-preset');
+            if (alignJustifyBtn) alignJustifyBtn.classList.remove('active-preset');
+        }
+        localStorage.setItem('userTextAlign', alignMode);
+    };
+
+    applyTextAlign(savedTextAlign);
+
+    if (alignLeftBtn) {
+        alignLeftBtn.onclick = () => {
+            saveReadingPosition();
+            applyTextAlign('left');
+            triggerLayoutObserver();
+        };
+    }
+    if (alignJustifyBtn) {
+        alignJustifyBtn.onclick = () => {
+            saveReadingPosition();
+            applyTextAlign('justify');
+            triggerLayoutObserver();
+        };
+    }
+    
     /* ===== LAST READ ===== */
     saveCurrentPage();
     showLastReadLink();
@@ -605,12 +639,206 @@ function init() {
         });
     }
 
-        // 🌟 အားလုံးပြီးဆုံးကြောင်း အချက်ပေးခြင်း (Auto Play အတွက်)
+    // 🌟 Custom Hex Color Feature Initialization & Logic
+    initCustomColorFeature();
+    
+    // 🌟 အားလုံးပြီးဆုံးကြောင်း အချက်ပေးခြင်း (Auto Play အတွက်)
     setTimeout(() => {
         document.dispatchEvent(new Event('paperReady'));
     }, 100);
 }
 
+// 🌟 Custom Color Picker Feature Implementation Logic (Hex & RGB Support Added with Refined UI/UX)
+function initCustomColorFeature() {
+    const textColorInput = document.getElementById('custom-text-color');
+    const bgColorInput = document.getElementById('custom-bg-color');
+    const confirmBtn = document.getElementById('color-confirm-btn');
+    const resetBtn = document.getElementById('color-reset-btn');
+    const chipsList = document.getElementById('color-chips-list');
+
+    if (!textColorInput || !bgColorInput || !confirmBtn || !resetBtn || !chipsList) return;
+
+    let history = JSON.parse(localStorage.getItem('customColorHistory')) || [];
+
+    const applyColors = (textHex, bgHex) => {
+        // Darkmode override guard: mark custom color active so darkmode/readingmode classes won't overwrite inline styles
+        document.body.setAttribute('data-custom-color', 'true');
+        
+        document.body.style.backgroundColor = bgHex;
+        const article = document.querySelector('article');
+        if (article) {
+            article.style.color = textHex;
+            const headers = article.querySelectorAll('h1, h2, h3, p');
+            headers.forEach(el => el.style.color = textHex);
+        }
+        localStorage.setItem('userCustomTextHex', textHex);
+        localStorage.setItem('userCustomBgHex', bgHex);
+    };
+
+    // Load saved custom colors if exist
+    const savedTextHex = localStorage.getItem('userCustomTextHex');
+    const savedBgHex = localStorage.getItem('userCustomBgHex');
+    if (savedTextHex && savedBgHex) {
+        textColorInput.value = savedTextHex;
+        bgColorInput.value = savedBgHex;
+        applyColors(savedTextHex, savedBgHex);
+    }
+
+    const renderChips = () => {
+        chipsList.innerHTML = '';
+        history.forEach((item, index) => {
+            const chip = document.createElement('div');
+            chip.className = 'color-chip';
+
+            chip.innerHTML = `
+                <div class="color-chip-preview-row">
+                    <div class="color-preview-box" style="color: ${item.text}; background: ${item.bg};" title="စာသားအရောင်">စာ</div>
+                    <div class="color-preview-box" style="color: #443300; background: ${item.bg};" title="နောက်ခံအရောင်">နောက်</div>
+                    <div class="color-chip-details">
+                        <span>စာသား: ${item.text}</span>
+                        <span>နောက်ခံ: ${item.bg}</span>
+                    </div>
+                </div>
+                <div class="color-chip-actions">
+                    <div class="color-chip-left-actions">
+                        <button class="color-chip-btn use-btn">သုံးရန်</button>
+                        <button class="color-chip-btn fav-btn" title="အကြိုက်ဆုံးအဖြစ်မှတ်ရန်">${item.favorite ? '★' : '☆'}</button>
+                    </div>
+                    <div class="delete-container">
+                        <button class="color-chip-btn del-btn" title="ဖျက်ရန်">🗑 ဖျက်ရန်</button>
+                    </div>
+                </div>
+                <div class="delete-confirm-slot"></div>
+            `;
+
+            // "သုံးရန်" ခလုတ်ကို နှိပ်၍ အရောင်အသုံးပြုခြင်း
+            chip.querySelector('.use-btn').onclick = () => {
+                textColorInput.value = item.text;
+                bgColorInput.value = item.bg;
+                applyColors(item.text, item.bg);
+            };
+
+            // Favorite toggle with limit checking (maximum 4 favorites allowed)
+            chip.querySelector('.fav-btn').onclick = (e) => {
+                e.stopPropagation();
+                const currentFavCount = history.filter(h => h.favorite).length;
+                if (!item.favorite && currentFavCount >= 4) {
+                    return; // အများဆုံး ၄ ခုသာ အကြိုက်ဆုံးလုပ်ခွင့်ပြုသည်
+                }
+                item.favorite = !item.favorite;
+                saveAndRender();
+            };
+
+            // Delete with inline UI confirmation below the buttons (No side-scrolling issue)
+            const delBtn = chip.querySelector('.del-btn');
+            const confirmSlot = chip.querySelector('.delete-confirm-slot');
+            delBtn.onclick = (e) => {
+                e.stopPropagation();
+                confirmSlot.innerHTML = `
+                    <div class="delete-confirm-box">
+                        <span>ဒီအရောင်မှတ်တမ်းကို ဖျက်မှာ သေချာပြီလား?</span>
+                        <div class="delete-confirm-buttons">
+                            <button class="yes-del">ဖျက်မည်</button>
+                            <button class="no-del">မဖျက်</button>
+                        </div>
+                    </div>
+                `;
+                confirmSlot.querySelector('.yes-del').onclick = (ev) => {
+                    ev.stopPropagation();
+                    history.splice(index, 1);
+                    saveAndRender();
+                };
+                confirmSlot.querySelector('.no-del').onclick = (ev) => {
+                    ev.stopPropagation();
+                    confirmSlot.innerHTML = '';
+                };
+            };
+
+            chipsList.appendChild(chip);
+        });
+    };
+
+    const saveAndRender = () => {
+        localStorage.setItem('customColorHistory', JSON.stringify(history));
+        renderChips();
+    };
+
+    // Helper function to validate and format color input (Hex or RGB)
+    const parseColorInput = (inputVal) => {
+        inputVal = inputVal.trim();
+        const hexRegex = /^#([0-9A-F]{3}){1,2}$/i;
+        const rgbRegex = /^rgb\(\s*(\d{1,3})\s*,\s*(\d{1,3})\s*,\s*(\d{1,3})\s*\)$/i;
+        const rawRgbNumbers = /^(\d{1,3})\s*,\s*(\d{1,3})\s*,\s*(\d{1,3})$/;
+
+        if (hexRegex.test(inputVal)) {
+            return inputVal;
+        } else if (rgbRegex.test(inputVal)) {
+            return inputVal;
+        } else if (rawRgbNumbers.test(inputVal)) {
+            return `rgb(${inputVal})`;
+        }
+        return null;
+    };
+
+    confirmBtn.onclick = () => {
+        const textVal = parseColorInput(textColorInput.value);
+        const bgVal = parseColorInput(bgColorInput.value);
+
+        if (!textVal || !bgVal) {
+            return;
+        }
+
+        applyColors(textVal, bgVal);
+
+        // Check if exact color combination already exists in history
+        const existingIndex = history.findIndex(h => h.text.toLowerCase() === textVal.toLowerCase() && h.bg.toLowerCase() === bgVal.toLowerCase());
+        
+        if (existingIndex !== -1) {
+            // If already exists, move it to the top (most recent)
+            const item = history.splice(existingIndex, 1)[0];
+            history.unshift(item);
+        } else {
+            // Add new color to the top
+            history.unshift({ text: textVal, bg: bgVal, favorite: false });
+            
+            // Limit total history to maximum 5 items
+            if (history.length > 5) {
+                // Find the oldest non-favorite item to remove first
+                let removed = false;
+                for (let i = history.length - 1; i >= 0; i--) {
+                    if (!history[i].favorite) {
+                        history.splice(i, 1);
+                        removed = true;
+                        break;
+                    }
+                }
+                // If all 5 items are favorites, remove the absolute last item as fallback
+                if (!removed) {
+                    history.pop();
+                }
+            }
+        }
+
+        saveAndRender();
+    };
+
+    resetBtn.onclick = () => {
+        document.body.removeAttribute('data-custom-color');
+        localStorage.removeItem('userCustomTextHex');
+        localStorage.removeItem('userCustomBgHex');
+        textColorInput.value = '';
+        bgColorInput.value = '';
+        document.body.style.backgroundColor = '';
+        const article = document.querySelector('article');
+        if (article) {
+            article.style.color = '';
+            article.querySelectorAll('h1, h2, h3, p').forEach(el => el.style.color = '');
+        }
+        location.reload();
+    };
+
+    renderChips();
+}
 
 /* ===== EXPORT FUNCTIONS TO GLOBAL WINDOW ===== */
 window.toggleTOC = toggleTOC;
@@ -624,5 +852,3 @@ window.changeWeight = changeWeight;
 
 /* == SINGLE DOMCONTENTLOADED == */
 document.addEventListener('DOMContentLoaded', init);
-
-
