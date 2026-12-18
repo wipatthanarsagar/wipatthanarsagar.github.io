@@ -383,7 +383,7 @@ color: #ffffff;
 
 /* နှိပ်လိုက်ရင် အဝါရောင်အဖျော့ ပေါ်ရန် အစ */
 * {
-    -webkit-tap-highlight-color: rgba(196, 145, 2, 0.16) !important;
+    -webkit-tap-highlight-color: rgba(196, 145, 2, 0.5) !important;
 }
 
 *:focus {
@@ -404,7 +404,7 @@ button.is-pressed::after, a.is-pressed::after {
     content: "";
     position: absolute;
     inset: 0;
-    background: rgba(196, 145, 2, 0.16);
+    background: rgba(196, 145, 2, 0.5);
     pointer-events: none;
 }
 /* နှိပ်လိုက်ရင် အဝါရောင်အဖျော့ ပေါ်ရန် အဆုံး */
