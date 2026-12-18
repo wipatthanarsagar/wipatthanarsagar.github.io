@@ -293,6 +293,7 @@ color: #ffffff;
     text-decoration: none; 
     display: flex;
     flex-direction: column;
+    align-items: center;
     transition: 0.3s;
 }
 .gallery-item:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
@@ -312,15 +313,18 @@ color: #ffffff;
     padding: 8px 24px;         /* စာသားဘေးပတ်ပတ်လည် Background အကျယ် (Padding) */
     font-size: 15px;           /* စာလုံးဆိုဒ် နည်းနည်းကြီးလိုက်ခြင်း */
     font-weight: bold;         /* စာလုံးကို အထူ (Bold) လုပ်ခြင်း */
+    font-family: inherit;
     text-align: center;
     color: #000000;            /* စာလုံးအရောင်ကို အဖြူရောင်ပြောင်းခြင်း */
     background-color: #C49102; /* စာသားနောက်ခံ */
+    border: none;
+    cursor: pointer;
     border-radius: 50px;       /* ခလုတ်ထောင့်လေးတွေကို ဝိုင်းဝိုင်းလေး ဖြစ်စေရန် */
     display: inline-block;     /* စာသားအကျယ်အတိုင်းပဲ နောက်ခံအရောင်ယူရန် */
     box-shadow: 0 2px 6px rgba(255, 204, 0, 0.3); /* ခလုတ်လေး ကြွနေသတ်ပုံစံ Shadow ထည့်ခြင်း */
     transition: background-color 0.2s ease;
 }
-.gallery-item:hover .text { background-color: #d4a017; }
+.gallery-item .text:hover { background-color: #d4a017; }
 
 /* --- ဓာတ်ပုံဘေးဆွဲ CSS အဆုံး --- */
 
