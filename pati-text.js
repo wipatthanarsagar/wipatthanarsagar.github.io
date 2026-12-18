@@ -1,8 +1,8 @@
 'use strict';
 
-// 🌟 ptext.js နှင့် ptext1.js ထဲက စာသား Array များကို Import လုပ်ပါတယ်
-import { ptextChapters } from './text.js';
-import { ptextChapters1 } from './text1.js';
+// 🌟 text.js နှင့် text1.js ထဲက စာသား Array များကို Import လုပ်ပါတယ်
+import { textChapters } from './text.js';
+import { textChapters1 } from './text1.js';
 
 /* == GLOBAL STATE == */
 let currentLineHeight = 2.0;
