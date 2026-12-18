@@ -403,25 +403,34 @@ body.reading-mode .brand-title {
 }
 /* စာသားကို Select လုပ်လိုက်တဲ့အခါ ပေါ်မယ့်အရောင် အဆုံး */
 
-/* နှိပ်လိုက်ရင် အဝါရောင် ပေါ်ရန် အစ*/
-/* ၁။ တစ်ကမ္ဘာလုံးရှိ နှိပ်သမျှ အရာအားလုံးအတွက် (Safari အပါအဝင်) */
+/* နှိပ်လိုက်ရင် အဝါရောင်အဖျော့ ပေါ်ရန် အစ */
 * {
-    /* ဖုန်းမှာ နှိပ်လိုက်ရင် ပေါ်တဲ့ အပြာရောင်ကို အဝါဖျော့ပြောင်းခြင်း (iOS Safari အတွက် အဓိက) */
-    -webkit-tap-highlight-color: #C49102 !important;
+    -webkit-tap-highlight-color: rgba(196, 145, 2, 0.5) !important;
 }
 
-/* ၂။ Desktop မှာ Tab ခလုတ်နှိပ်လို့ဖြစ်ဖြစ်၊ Mouse နဲ့နှိပ်လို့ဖြစ်ဖြစ် ပေါ်တဲ့ အပြာရောင်ဘောင်ကို ဖျောက်ခြင်း */
 *:focus {
-    outline: 2px solid #C49102 !important; /* အပြာရောင်အစား အဝါရောင်ဘောင်ပြောင်းခြင်း */
+    outline: 2px solid rgba(196, 145, 2, 0.4) !important;
     outline-offset: 1px;
 }
 
-/* ၃။ Safari မှာ ခလုတ်တွေ နှိပ်လိုက်တဲ့အခါ အပြာရောင် Highlight ဖြစ်တာကို တားဆီးရန် */
-button:active, a:active {
-    background-color: #C49102 !important;
+button, a {
+    position: relative;
+    overflow: hidden;
 }
 
-/* နှိပ်လိုက်ရင် အဝါရောင် ပေါ်ရန် အဆုံး*/
+button:active, a:active {
+    transform: scale(0.98);
+}
+
+button.is-pressed::after, a.is-pressed::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(196, 145, 2, 0.5);
+    pointer-events: none;
+}
+/* နှိပ်လိုက်ရင် အဝါရောင်အဖျော့ ပေါ်ရန် အဆုံး */
+
 
 
 
