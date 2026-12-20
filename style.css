@@ -1,15 +1,15 @@
-body {
-  font-family: "Myanmar Text", "Noto Sans Myanmar", sans-serif;
-  background-color: var(--bg-color, #ffffff);
-  color: var(--text-color, #C49102);
+Body {
+  font-family: "Myanmar Text", sans-serif;
+  background-color: #ffffff;
+  color: #C49102; /* စာအဝါ */
   margin: 0;
   padding: 0;
 }
 
 /* 📝 Main content */
 main {
-  padding-top: 56px;
-  padding-bottom: 120px;
+  padding-top: 56px; /* Top Bar အမြင့် 56px အတိုင်း ကွက်တိနေရာယူရန် */
+  padding-bottom: 400px;
   padding-left: 0.5rem;
   padding-right: 0.5rem;
   text-align: center;
@@ -17,9 +17,9 @@ main {
 
 /* 🌟 Active link style (soft gold) */
 .bottom-nav a.active {
-  background-color: rgba(255, 215, 0, 0.2);
-  box-shadow: 0 0 6px rgba(255, 215, 0, 0.3);
-  text-decoration: none;
+ background-color: rgba(255, 215, 0, 0.2); /* အဖျော့ အဝါ */
+  box-shadow: 0 0 6px rgba(255, 215, 0, 0.3); /* အဖျော့ shadow */
+text-decoration: none;
 }
 
 /* 📚 Bottom Category Bar */
@@ -31,47 +31,50 @@ main {
   display: flex;
   justify-content: space-around;
   background-color: #222;
-  padding: 0.8rem 0;
+  padding: 0.8rem 0; 
   z-index: 5;
 }
 
-/* Avatar */
+/* အပေါ်ဆုံးက လိုဂို ပုံအတွက် အစ */
+/* Avatar အတွက် လိုအပ်သော CSS */
 .avatar-container {
-  width: 120px;
-  height: 120px;
-  margin: 100px auto 0;
-  padding: 5px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  box-sizing: border-box;
+    width: 120px;
+    height: 120px;
+    margin: 100px auto 0;
+   /* border-radius: 50%;
+    border: 1px solid #FFD700;*/
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
 }
 
 .avatar {
-  width: 100%;
-  height: 100%;
-  border-radius: 50%;
-  object-fit: cover;
-  display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
 }
+/* အပေါ်ဆုံးက လိုဂို ပုံအတွက် အဆုံး */
 
 .bottom-nav a {
-  display: flex;
-  flex-direction: column;
+  display: flex;            /* vertical layout */
+  flex-direction: column;   /* emoji အပေါ်၊ စာ အောက် */
   align-items: center;
   color: #EAB308;
   text-decoration: none;
   font-weight: bold;
   padding: 4px 6px;
   border-radius: 6px;
-  transition: background-color 0.3s ease;
-  font-size: 16px;
+  transition: background-color 0.3s ease; font-size: 16px;
 }
 .bottom-nav a:hover { background-color: rgba(255, 215, 0, 0.1); }
 
 .bottom-nav a .icon {
-  font-size: 18px;
-  margin-bottom: 4px;
+  font-size: 18px;       /* emoji အရွယ်အစား */
+  margin-bottom: 4px;    /* emoji နဲ့ စာကြား အကွာအဝေး */
 }
 
 /* --- Binance / Telegram Style Top Header Bar --- */
@@ -80,18 +83,21 @@ main {
   top: 0;
   left: 0;
   width: 100%;
-  height: 56px;
+  height: 56px; /* App Bar Standard Height */
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 0 1rem;
   box-sizing: border-box;
   z-index: 9999;
+  
+  /* Light Mode အခြေခံ အရောင်များ */
   background-color: #ffffff;
   border-bottom: 1px solid rgba(0, 0, 0, 0.08);
   transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
+/* ဘယ်ဘက် Logo နှင့် စာသား အပြင်အဆင် */
 .top-bar-left .brand-logo {
   display: flex;
   align-items: center;
@@ -112,23 +118,26 @@ main {
   align-items: center;
 }
 
+/* ညာဘက် ခလုတ်ထည့်ရန် Container */
 .top-bar-right {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
+  gap: 12px; /* ခလုတ် နှစ်ခုကြား အကွာအဝေး */
 }
 
+/* --- Dark Mode ရောက်ပါက Header Bar အရောင်ပြောင်းလဲခြင်း --- */
 body.dark-mode .top-bar {
   background-color: #000000;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 body.dark-mode .brand-title {
-  color: #ffffff;
-  font-weight: 500;
+  color: #ffffff; /* Dark mode တွင် အဝါရောင် စာသား */
+font-weight: 500;
 }
 
+/* --- Reading Mode အရောင်ပြောင်းလဲခြင်း --- */
 body.reading-mode .top-bar {
   background-color: #f4ecd8;
   border-bottom: 1px solid rgba(67, 52, 34, 0.15);
@@ -138,6 +147,7 @@ body.reading-mode .brand-title {
   color: #5b4636;
 }
 
+/* စာပို့ရန် SVG Message ခလုတ် (Top Bar ညာဘက် ထည့်သွင်းထားသည်) */
 .fixed-message-btn {
   color: #000000;
   display: flex;
@@ -161,144 +171,286 @@ body.reading-mode .fixed-message-btn {
   fill: #5b4636;
 }
 
+
+/* စာသားကို Select လုပ်လိုက်တဲ့အခါ ပေါ်မယ့်အရောင် */
 ::selection {
-  background-color: #C49102 !important;
-  color: #000000 !important;
+    background-color: #C49102 !important; /* အရှင်ဘုရား ကြိုက်နှစ်သက်သော အဝါရောင် */
+    color: #000000 !important;           /* စာလုံးအရောင်ကို အမည်းရောင်ပြောင်းခြင်း */
 }
 
+/* Safari browser အတွက်ပါ ထည့်သွင်းခြင်း */
 ::-moz-selection {
-  background-color: #C49102 !important;
-  color: #000000 !important;
+    background-color: #C49102 !important;
+    color: #000000 !important;
 }
 
-/* Section Title */
+/* --- ဓာတ်ပုံဘေးဆွဲ CSS အစ --- */
+
+/* ၂။ ခေါင်းစဉ် အလှပြင်ဆင်ခြင်း */
 .section-title {
-  font-size: 1.1rem;
-  margin: 100px 0 10px 5px;
-  padding: 6px 12px;
-  background-color: #ffffff;
-  border-radius: 20px;
-  border: 1px solid #000000;
-  color: #000000;
+    font-size: 1.1rem;
+    margin: 60px 0 10px 5px;
+    padding-left: 12px;
+    background-color:#ffffff; 
+    border-radius:20px;
+    border: 1px solid #000000; 
+    margin-top: 100px;
+    color: #000000;
   font-weight: bold;
-  text-align: center;
+    text-align: center;
 }
 
 body.reading-mode .section-title {
-  color: #5b4636;
-  background-color: #f4ecd8;
-  border: 1px solid #5b4636;
+color: #5b4636;
+ background-color: #f4ecd8;
+  border: 1px solid #5b4636; 
 }
 
 body.dark-mode .section-title {
-  color: #ffffff;
-  background-color: #000000;
-  border: 0.5px solid #ffffff;
+color: #ffffff;
+ background-color: #000000;
+  border: 0.5px solid #ffffff; 
   font-weight: 500;
 }
 
+/* 🖥️ Desktop ပေါ်တွင် ဝဘ်ဆိုက်တစ်ခုလုံး 720px အတိုင်း တသမတ်တည်းဖြစ်အောင် ထိန်းညှိခြင်း */
 @media (min-width: 768px) {
-  main {
-    max-width: 720px;
-    margin-left: auto;
-    margin-right: auto;
-    box-sizing: border-box;
-  }
+    main {
+        max-width: 720px;
+        margin-left: auto;
+        margin-right: auto;
+        box-sizing: border-box;
+    }
 }
 
-/* Gallery */
+/* ၃။ ပုံများကို ဘေးတိုက် Scroll ဆွဲနိုင်အောင် လုပ်ဆောင်ခြင်း (Container) */
 .gallery-list {
-  display: flex;
-  overflow-x: auto;
-  gap: 15px;
-  padding: 10px 5px;
-  scroll-behavior: smooth;
-  margin-top: 20px;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-  -webkit-overflow-scrolling: touch;
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+    padding: 10px 5px;
+    scroll-behavior: smooth;
+    margin-top: 20px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
 }
 
 .gallery-list::-webkit-scrollbar {
-  display: none;
+    display: none;
 }
 
+/* ၄။ ဓာတ်ပုံကတ် တစ်ခုချင်းစီ၏ အရွယ်အစားနှင့် အလှအပ */
 .gallery-item {
-  flex: 0 0 240px;
-  background: #ffffff;
-  border-radius: 12px;
-  overflow: hidden;
-  border: 1px solid #eee;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-  text-decoration: none;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  transition: 0.3s;
+    flex: 0 0 240px;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #eee;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    text-decoration: none; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.3s;
 }
-.gallery-item:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); }
+.gallery-item:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
 
 .gallery-item img {
-  width: 100%;
-  height: 250px;
-  object-fit: cover;
-  object-position: top;
-  display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
 }
 
 .gallery-item .text {
-  margin: 12px auto;
-  padding: 8px 24px;
-  font-size: 15px;
-  font-weight: bold;
-  font-family: inherit;
-  text-align: center;
-  color: #000000;
-  background-color: #C49102;
-  border: none;
-  cursor: pointer;
-  border-radius: 50px;
-  display: inline-block;
-  box-shadow: 0 2px 6px rgba(255, 204, 0, 0.3);
-  transition: background-color 0.2s ease;
+    margin: 12px auto;
+    padding: 8px 24px;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: inherit;
+    text-align: center;
+    color: #000000;
+    background-color: #C49102;
+    border: none;
+    cursor: pointer;
+    border-radius: 50px;
+    display: inline-block;
+    box-shadow: 0 2px 6px rgba(255, 204, 0, 0.3);
+    transition: background-color 0.2s ease;
 }
 .gallery-item .text:hover { background-color: #d4a017; }
+/* --- ဓာတ်ပုံဘေးဆွဲ CSS အဆုံး --- */
 
-/* Footer Hub SVG Container */
+/* --- Footer Directory Hub (Theme-Adaptive SVG + Hover + Popup) အစ --- */
 .footer-hub {
-  margin-top: 20px;
-}
+  --hub-frame-bg: #ffffff;
+  --hub-header-bg: #f9f9fb;
+  --hub-card-bg: #ffffff;
+  --hub-group-bg: #f7f7f9;
+  --hub-border: rgba(0, 0, 0, 0.14);
+  --hub-divider: rgba(0, 0, 0, 0.1);
+  --hub-title: #000000;
+  --hub-sub: #4b4f5c;
+  --hub-muted: #6c7080;
+  --hub-accent: #C49102;
+  --hub-badge-bg: rgba(196, 145, 2, 0.12);
+  --hub-badge-border: rgba(196, 145, 2, 0.45);
+  --hub-qr-bg: #ffffff;
+  --hub-logo-bg: rgba(196, 145, 2, 0.12);
+  --hub-btn-bg: #C49102;
+  --hub-btn-hover: #d4a017;
+  --hub-btn-text: #000000;
 
-.hub-svg-wrap {
+  margin-top: 100px;
   display: flex;
   justify-content: center;
-  margin-top: 18px;
+  width: 100%;
+}
+
+body.reading-mode .footer-hub {
+  --hub-frame-bg: #f4ecd8;
+  --hub-header-bg: #ede4d3;
+  --hub-card-bg: #f8f2e4;
+  --hub-group-bg: #efe7d6;
+  --hub-border: rgba(91, 70, 54, 0.28);
+  --hub-divider: rgba(91, 70, 54, 0.16);
+  --hub-title: #5b4636;
+  --hub-sub: #6f5846;
+  --hub-muted: #856b56;
+  --hub-accent: #9c7200;
+  --hub-badge-bg: rgba(196, 145, 2, 0.15);
+  --hub-badge-border: rgba(91, 70, 54, 0.35);
+  --hub-qr-bg: #ffffff;
+  --hub-logo-bg: rgba(91, 70, 54, 0.1);
+  --hub-btn-bg: #C49102;
+  --hub-btn-hover: #b38300;
+  --hub-btn-text: #000000;
+}
+
+body.dark-mode .footer-hub {
+  --hub-frame-bg: #08080A;
+  --hub-header-bg: #0E0F13;
+  --hub-card-bg: #101115;
+  --hub-group-bg: #101115;
+  --hub-border: rgba(255, 255, 255, 0.12);
+  --hub-divider: rgba(255, 255, 255, 0.08);
+  --hub-title: #ffffff;
+  --hub-sub: #C4C8D4;
+  --hub-muted: #8D93A5;
+  --hub-accent: #C49102;
+  --hub-badge-bg: rgba(196, 145, 2, 0.12);
+  --hub-badge-border: rgba(196, 145, 2, 0.38);
+  --hub-qr-bg: #ffffff;
+  --hub-logo-bg: rgba(196, 145, 2, 0.14);
+  --hub-btn-bg: #C49102;
+  --hub-btn-hover: #d4a017;
+  --hub-btn-text: #08080A;
 }
 
 #directoryHubSvg {
+  width: 100%;
   max-width: 360px;
   height: auto;
   display: block;
-  font-family: "Myanmar Text", "Noto Sans Myanmar", sans-serif;
+  font-family: "Myanmar Text", sans-serif;
 }
 
-.hub-qr-hit,
-.hub-open-hit,
-.hub-copy-hit {
+#directoryHubSvg .hub-frame {
+  fill: var(--hub-frame-bg);
+  stroke: var(--hub-accent);
+  stroke-width: 1.25;
+  transition: fill 0.35s ease, stroke 0.35s ease;
+}
+
+#directoryHubSvg .hub-header-card {
+  fill: var(--hub-header-bg);
+  stroke: var(--hub-badge-border);
+  stroke-width: 1;
+}
+
+#directoryHubSvg .hub-card-bg {
+  fill: var(--hub-card-bg);
+  stroke: var(--hub-border);
+  stroke-width: 1;
+  transition: stroke 0.25s ease, fill 0.35s ease;
+}
+
+#directoryHubSvg .hub-group-bg {
+  fill: var(--hub-group-bg);
+  stroke: var(--hub-border);
+  stroke-width: 1;
+  transition: stroke 0.25s ease, fill 0.35s ease;
+}
+
+#directoryHubSvg .hub-badge-bg {
+  fill: var(--hub-badge-bg);
+  stroke: var(--hub-badge-border);
+  stroke-width: 0.8;
+}
+
+#directoryHubSvg .hub-divider {
+  stroke: var(--hub-divider);
+  stroke-width: 1;
+}
+
+#directoryHubSvg .hub-title { fill: var(--hub-title); }
+#directoryHubSvg .hub-sub { fill: var(--hub-sub); }
+#directoryHubSvg .hub-muted { fill: var(--hub-muted); }
+#directoryHubSvg .hub-accent { fill: var(--hub-accent); }
+
+#directoryHubSvg .hub-qr-box {
+  fill: var(--hub-qr-bg);
+  stroke: var(--hub-accent);
+  stroke-width: 1;
+}
+
+#directoryHubSvg .hub-logo-ring {
+  fill: var(--hub-logo-bg);
+  stroke: var(--hub-accent);
+  stroke-width: 0.9;
+}
+
+#directoryHubSvg .hub-btn-bg {
+  fill: var(--hub-btn-bg);
+  transition: fill 0.2s ease, transform 0.2s ease;
+}
+
+#directoryHubSvg .hub-btn-text { fill: var(--hub-btn-text); }
+
+/* Hover & Active feedback on SVG cards and buttons */
+#directoryHubSvg .hub-card {
+  transition: transform 0.25s ease;
+}
+
+#directoryHubSvg .hub-card:hover .hub-card-bg,
+#directoryHubSvg .hub-card:hover .hub-group-bg {
+  stroke: var(--hub-accent);
+}
+
+#directoryHubSvg .hub-qr-hit,
+#directoryHubSvg .hub-open-hit,
+#directoryHubSvg .hub-copy-hit {
   cursor: pointer;
   outline: none;
 }
 
-.hub-qr-hit:hover rect,
-.hub-open-hit:hover rect,
-.hub-copy-hit:hover rect {
-  filter: brightness(1.08);
+#directoryHubSvg .hub-open-hit:hover .hub-btn-bg,
+#directoryHubSvg .hub-copy-hit:hover .hub-btn-bg {
+  fill: var(--hub-btn-hover);
+}
+
+#directoryHubSvg .hub-qr-hit:hover .hub-qr-box {
+  stroke-width: 1.8;
+}
+
+#directoryHubSvg .is-pressed .hub-btn-bg {
+  fill: var(--hub-btn-hover);
 }
 
 /* QR Popup Modal */
-.qr-modal[hidden] {
-  display: none;
-}
+.qr-modal[hidden] { display: none; }
 
 .qr-modal {
   position: fixed;
@@ -313,8 +465,7 @@ body.dark-mode .section-title {
 .qr-modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.78);
-  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.72);
 }
 
 .qr-modal-card {
@@ -322,12 +473,12 @@ body.dark-mode .section-title {
   z-index: 1;
   width: 100%;
   max-width: 340px;
-  background: #101115;
-  color: #ffffff;
-  border: 1px solid rgba(196, 145, 2, 0.55);
+  background: var(--bg-color, #ffffff);
+  color: var(--text-color, #000000);
+  border: 1px solid #C49102;
   border-radius: 22px;
   padding: 18px;
-  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.65);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
   text-align: left;
 }
 
@@ -341,20 +492,20 @@ body.dark-mode .section-title {
 .qr-modal-title {
   margin: 0;
   font-size: 1rem;
-  color: #ffffff;
+  color: var(--text-color, #000000);
 }
 
 .qr-modal-sub {
   margin: 4px 0 0;
   font-size: 0.78rem;
-  color: #c49102;
+  color: #C49102;
   word-break: break-all;
 }
 
 .qr-modal-close {
-  background: rgba(255, 255, 255, 0.08);
-  color: #ffffff;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: transparent;
+  color: var(--text-color, #000000);
+  border: 1px solid rgba(196, 145, 2, 0.45);
   border-radius: 50%;
   width: 32px;
   height: 32px;
@@ -365,6 +516,7 @@ body.dark-mode .section-title {
 .qr-modal-stage {
   margin-top: 14px;
   background: #ffffff;
+  border: 1px solid rgba(196, 145, 2, 0.35);
   border-radius: 16px;
   padding: 14px;
   min-height: 220px;
@@ -397,7 +549,7 @@ body.dark-mode .section-title {
 .qr-btn-secondary {
   flex: 1;
   padding: 10px 12px;
-  border-radius: 999px;
+  border-radius: 50px;
   font-size: 0.85rem;
   font-weight: bold;
   text-align: center;
@@ -407,20 +559,18 @@ body.dark-mode .section-title {
 }
 
 .qr-btn-primary {
-  background: #c49102;
-  color: #08080a;
+  background: #C49102;
+  color: #000000;
 }
 
 .qr-btn-secondary {
-  background: #1c1e26;
-  color: #ffffff;
-  border: 1px solid rgba(196, 145, 2, 0.35);
+  background: transparent;
+  color: var(--text-color, #000000);
+  border: 1px solid #C49102;
 }
 
 /* Toast */
-.hub-toast[hidden] {
-  display: none;
-}
+.hub-toast[hidden] { display: none; }
 
 .hub-toast {
   position: fixed;
@@ -428,39 +578,41 @@ body.dark-mode .section-title {
   bottom: 84px;
   transform: translateX(-50%);
   z-index: 10001;
-  background: #0e0f13;
-  color: #c49102;
-  border: 1px solid rgba(196, 145, 2, 0.65);
-  border-radius: 999px;
+  background: var(--bottom-nav-bg, #222222);
+  color: #C49102;
+  border: 1px solid #C49102;
+  border-radius: 50px;
   padding: 8px 18px;
   font-size: 0.85rem;
   font-weight: bold;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
 }
+/* --- Footer Directory Hub အဆုံး --- */
 
-/* Tap highlight */
+/* နှိပ်လိုက်ရင် အဝါရောင်အဖျော့ ပေါ်ရန် အစ */
 * {
-  -webkit-tap-highlight-color: rgba(196, 145, 2, 0.5) !important;
+    -webkit-tap-highlight-color: rgba(196, 145, 2, 0.5) !important;
 }
 
-*:focus-visible {
-  outline: 2px solid rgba(196, 145, 2, 0.7) !important;
-  outline-offset: 2px;
+*:focus {
+    outline: 2px solid rgba(196, 145, 2, 0.4) !important;
+    outline-offset: 1px;
 }
 
 button, a {
-  position: relative;
-  overflow: hidden;
+    position: relative;
+    overflow: hidden;
 }
 
 button:active, a:active {
-  transform: scale(0.98);
+    transform: scale(0.98);
 }
 
 button.is-pressed::after, a.is-pressed::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(196, 145, 2, 0.5);
-  pointer-events: none;
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(196, 145, 2, 0.5);
+    pointer-events: none;
 }
+/* နှိပ်လိုက်ရင် အဝါရောင်အဖျော့ ပေါ်ရန် အဆုံး */
