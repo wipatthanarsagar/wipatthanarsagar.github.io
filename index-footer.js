@@ -1,12 +1,6 @@
 (() => {
   'use strict';
 
-  /**
-   * နောက်မှ ကိုယ့်ဘာသာ ပြောင်းလို့ရမယ့် Config နေရာတစ်ခုတည်း
-   * - url: ဖွင့်ရန် နှိပ်ရင် သွားမယ့် link
-   * - qrWebp: SVG ထဲက 28x28 thumbnail နဲ့ Popup QR ကြီးမှာ ပြမယ့် .webp လမ်းကြောင်း
-   * - logoWebp: Primary / Mirror Website အတွက် သီးခြား .webp logo လမ်းကြောင်း
-   */
   const HUB_CONFIG = {
     channels: {
       'tiktok-account': {
@@ -59,7 +53,7 @@
       'primary-website': {
         label: 'Primary Website',
         url: 'https://wipatthanarsagar.github.io',
-        logoWebp: ''
+        logoWebp: 'https://wipatthanarsagar.github.io/wipatthanarsagarlogo1.webp'
       },
       'mirror-website': {
         label: 'Mirror Website',
@@ -73,6 +67,7 @@
     }
   };
 
+  const hubSection = document.querySelector('.footer-hub');
   const svg = document.getElementById('directoryHubSvg');
   const modal = document.getElementById('qrModal');
   const modalTitle = document.getElementById('qrModalTitle');
@@ -85,6 +80,18 @@
 
   let toastTimer = null;
   let activeUrl = '';
+
+  function syncHubTheme() {
+    if (!hubSection) return;
+    const body = document.body;
+    if (body.classList.contains('dark-mode')) {
+      hubSection.dataset.theme = 'dark';
+    } else if (body.classList.contains('reading-mode')) {
+      hubSection.dataset.theme = 'reading';
+    } else {
+      hubSection.dataset.theme = 'light';
+    }
+  }
 
   function showToast(message) {
     if (!toast) return;
@@ -120,7 +127,6 @@
   function applyMediaConfig() {
     if (!svg) return;
 
-    // QR .webp thumbnails
     svg.querySelectorAll('image[data-qr-img]').forEach((imgEl) => {
       const key = imgEl.getAttribute('data-qr-img');
       const src = HUB_CONFIG.channels[key]?.qrWebp || '';
@@ -130,7 +136,6 @@
       }
     });
 
-    // Website logo .webp (fallback W/M hides once image loads)
     svg.querySelectorAll('image[data-logo-img]').forEach((imgEl) => {
       const key = imgEl.getAttribute('data-logo-img');
       const src = HUB_CONFIG.websites[key]?.logoWebp || '';
@@ -226,18 +231,23 @@
     }
   });
 
-  // Tap feedback for HTML buttons/links
+  // Tap feedback for HTML & SVG action triggers
   document.addEventListener('pointerdown', (e) => {
-    const el = e.target.closest('button, a');
+    const el = e.target.closest('button, a, .hub-qr-hit, .hub-open-hit, .hub-copy-hit');
     if (el) el.classList.add('is-pressed');
   }, { passive: true });
 
   ['pointerup', 'pointercancel', 'pointerleave'].forEach((evt) => {
     document.addEventListener(evt, (e) => {
-      const el = e.target.closest('button, a');
+      const el = e.target.closest('button, a, .hub-qr-hit, .hub-open-hit, .hub-copy-hit');
       if (el) el.classList.remove('is-pressed');
     }, { passive: true });
   });
 
+  // Watch darkmode.js class changes on <body>
+  const themeObserver = new MutationObserver(syncHubTheme);
+  themeObserver.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+
+  syncHubTheme();
   applyMediaConfig();
 })();
