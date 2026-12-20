@@ -34,8 +34,8 @@
         icon: 'telegram',
         items: [
           { key: 'telegram-channel', title: 'ချန်နယ်', url: 'https://t.me/wipatthanarsagar', qrWebp: 'telegram-channel.webp' },
-          { key: 'telegram-group', title: 'အဖွဲ့', url: 'https://t.me/wipatthanarsagarcommunity', qrWebp: '' },
-          { key: 'telegram-account', title: 'အကောင့်', url: 'https://t.me/PhyoKyawHtat', qrWebp: '' }
+          { key: 'telegram-group', title: 'အဖွဲ့', url: 'https://t.me/wipatthanarsagarcommunity', qrWebp: 'telegram-group.webp' },
+          { key: 'telegram-account', title: 'အကောင့်', url: 'https://t.me/PhyoKyawHtat', qrWebp: 'telegram-account.webp' }
         ]
       },
       {
