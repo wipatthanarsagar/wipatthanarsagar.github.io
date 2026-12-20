@@ -2,6 +2,7 @@
   'use strict';
 
   const HUB_CONFIG = {
+    headerLogoWebp: 'https://wipatthanarsagar.github.io/wipatthanarsagarlogo1.webp',
     channels: {
       'tiktok-account': {
         label: 'TikTok · အကောင့်',
@@ -67,7 +68,6 @@
     }
   };
 
-  const hubSection = document.querySelector('.footer-hub');
   const svg = document.getElementById('directoryHubSvg');
   const modal = document.getElementById('qrModal');
   const modalTitle = document.getElementById('qrModalTitle');
@@ -80,18 +80,6 @@
 
   let toastTimer = null;
   let activeUrl = '';
-
-  function syncHubTheme() {
-    if (!hubSection) return;
-    const body = document.body;
-    if (body.classList.contains('dark-mode')) {
-      hubSection.dataset.theme = 'dark';
-    } else if (body.classList.contains('reading-mode')) {
-      hubSection.dataset.theme = 'reading';
-    } else {
-      hubSection.dataset.theme = 'light';
-    }
-  }
 
   function showToast(message) {
     if (!toast) return;
@@ -126,6 +114,12 @@
 
   function applyMediaConfig() {
     if (!svg) return;
+
+    const headerLogo = svg.querySelector('image[data-header-logo]');
+    if (headerLogo && HUB_CONFIG.headerLogoWebp) {
+      headerLogo.setAttribute('href', HUB_CONFIG.headerLogoWebp);
+      headerLogo.setAttributeNS('http://www.w3.org/1999/xlink', 'href', HUB_CONFIG.headerLogoWebp);
+    }
 
     svg.querySelectorAll('image[data-qr-img]').forEach((imgEl) => {
       const key = imgEl.getAttribute('data-qr-img');
@@ -244,10 +238,5 @@
     }, { passive: true });
   });
 
-  // Watch darkmode.js class changes on <body>
-  const themeObserver = new MutationObserver(syncHubTheme);
-  themeObserver.observe(document.body, { attributes: true, attributeFilter: ['class'] });
-
-  syncHubTheme();
   applyMediaConfig();
 })();
