@@ -15,7 +15,7 @@
         color: '#1C1E26',
         icon: 'tiktok',
         url: 'https://www.tiktok.com/@wipatthanarsagar?_r=1&_t=ZS-99oVGrDu648',
-        qrWebp: ''
+        qrWebp: 'tiktok.webp'
       },
       {
         key: 'youtube-channel',
@@ -24,7 +24,7 @@
         color: '#FF0033',
         icon: 'youtube',
         url: 'https://youtube.com/@wipatthanarsagar?si=Owclg8kcN0oYGdr7',
-        qrWebp: ''
+        qrWebp: 'youtube.webp'
       }
     ],
     groups: [
