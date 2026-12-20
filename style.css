@@ -221,6 +221,10 @@ color: #ffffff;
         margin-right: auto;
         box-sizing: border-box;
     }
+
+    .footer-hub .hub-svg-shell {
+        max-width: 720px;
+    }
 }
 
 /* ၃။ ပုံများကို ဘေးတိုက် Scroll ဆွဲနိုင်အောင် လုပ်ဆောင်ခြင်း (Container) */
@@ -283,90 +287,103 @@ color: #ffffff;
 .gallery-item .text:hover { background-color: #d4a017; }
 /* --- ဓာတ်ပုံဘေးဆွဲ CSS အဆုံး --- */
 
-/* --- Footer Directory Hub (Theme-Adaptive SVG + Hover + Popup) အစ --- */
+/* --- Footer Hub (Theme-Adaptive · Clean Border · Hover Scale) အစ --- */
 .footer-hub {
   --hub-frame-bg: #ffffff;
-  --hub-header-bg: #f9f9fb;
+  --hub-frame-border: rgba(0, 0, 0, 0.14);
+  --hub-header-bg: #ffffff;
   --hub-card-bg: #ffffff;
-  --hub-group-bg: #f7f7f9;
+  --hub-group-bg: #f5f5f5;
   --hub-border: rgba(0, 0, 0, 0.14);
-  --hub-divider: rgba(0, 0, 0, 0.1);
+  --hub-hover-border: rgba(0, 0, 0, 0.32);
+  --hub-divider: rgba(0, 0, 0, 0.12);
   --hub-title: #000000;
-  --hub-sub: #4b4f5c;
-  --hub-muted: #6c7080;
+  --hub-sub: #444444;
+  --hub-muted: #666666;
   --hub-accent: #C49102;
-  --hub-badge-bg: rgba(196, 145, 2, 0.12);
-  --hub-badge-border: rgba(196, 145, 2, 0.45);
+  --hub-badge-bg: #E0E0E0;
   --hub-qr-bg: #ffffff;
-  --hub-logo-bg: rgba(196, 145, 2, 0.12);
+  --hub-logo-bg: #E0E0E0;
   --hub-btn-bg: #C49102;
   --hub-btn-hover: #d4a017;
   --hub-btn-text: #000000;
 
   margin-top: 100px;
+  width: 100%;
   display: flex;
   justify-content: center;
-  width: 100%;
 }
 
 body.reading-mode .footer-hub {
   --hub-frame-bg: #f4ecd8;
+  --hub-frame-border: rgba(91, 70, 54, 0.28);
   --hub-header-bg: #ede4d3;
   --hub-card-bg: #f8f2e4;
-  --hub-group-bg: #efe7d6;
-  --hub-border: rgba(91, 70, 54, 0.28);
-  --hub-divider: rgba(91, 70, 54, 0.16);
+  --hub-group-bg: #ede4d3;
+  --hub-border: rgba(91, 70, 54, 0.24);
+  --hub-hover-border: #5b4636;
+  --hub-divider: rgba(91, 70, 54, 0.18);
   --hub-title: #5b4636;
-  --hub-sub: #6f5846;
-  --hub-muted: #856b56;
-  --hub-accent: #9c7200;
-  --hub-badge-bg: rgba(196, 145, 2, 0.15);
-  --hub-badge-border: rgba(91, 70, 54, 0.35);
+  --hub-sub: #6b5341;
+  --hub-muted: #826752;
+  --hub-accent: #C49102;
+  --hub-badge-bg: #e5dac5;
   --hub-qr-bg: #ffffff;
-  --hub-logo-bg: rgba(91, 70, 54, 0.1);
+  --hub-logo-bg: #e5dac5;
   --hub-btn-bg: #C49102;
   --hub-btn-hover: #b38300;
   --hub-btn-text: #000000;
 }
 
 body.dark-mode .footer-hub {
-  --hub-frame-bg: #08080A;
-  --hub-header-bg: #0E0F13;
-  --hub-card-bg: #101115;
-  --hub-group-bg: #101115;
-  --hub-border: rgba(255, 255, 255, 0.12);
-  --hub-divider: rgba(255, 255, 255, 0.08);
+  --hub-frame-bg: #000000;
+  --hub-frame-border: rgba(255, 255, 255, 0.18);
+  --hub-header-bg: #111111;
+  --hub-card-bg: #121212;
+  --hub-group-bg: #0d0d0d;
+  --hub-border: rgba(255, 255, 255, 0.16);
+  --hub-hover-border: rgba(255, 255, 255, 0.45);
+  --hub-divider: rgba(255, 255, 255, 0.12);
   --hub-title: #ffffff;
-  --hub-sub: #C4C8D4;
-  --hub-muted: #8D93A5;
+  --hub-sub: #cccccc;
+  --hub-muted: #999999;
   --hub-accent: #C49102;
-  --hub-badge-bg: rgba(196, 145, 2, 0.12);
-  --hub-badge-border: rgba(196, 145, 2, 0.38);
+  --hub-badge-bg: #1e1e1e;
   --hub-qr-bg: #ffffff;
-  --hub-logo-bg: rgba(196, 145, 2, 0.14);
+  --hub-logo-bg: #1e1e1e;
   --hub-btn-bg: #C49102;
   --hub-btn-hover: #d4a017;
-  --hub-btn-text: #08080A;
+  --hub-btn-text: #000000;
+}
+
+.hub-svg-shell {
+  width: 100%;
+  max-width: 360px;
 }
 
 #directoryHubSvg {
   width: 100%;
-  max-width: 360px;
   height: auto;
   display: block;
+  overflow: visible;
   font-family: "Myanmar Text", sans-serif;
 }
 
 #directoryHubSvg .hub-frame {
   fill: var(--hub-frame-bg);
-  stroke: var(--hub-accent);
-  stroke-width: 1.25;
+  stroke: var(--hub-frame-border);
+  stroke-width: 1;
   transition: fill 0.35s ease, stroke 0.35s ease;
 }
 
 #directoryHubSvg .hub-header-card {
   fill: var(--hub-header-bg);
-  stroke: var(--hub-badge-border);
+  stroke: var(--hub-border);
+  stroke-width: 1;
+}
+
+#directoryHubSvg .hub-header-ring {
+  stroke: var(--hub-border);
   stroke-width: 1;
 }
 
@@ -374,19 +391,19 @@ body.dark-mode .footer-hub {
   fill: var(--hub-card-bg);
   stroke: var(--hub-border);
   stroke-width: 1;
-  transition: stroke 0.25s ease, fill 0.35s ease;
+  transition: fill 0.35s ease, stroke 0.25s ease;
 }
 
 #directoryHubSvg .hub-group-bg {
   fill: var(--hub-group-bg);
   stroke: var(--hub-border);
   stroke-width: 1;
-  transition: stroke 0.25s ease, fill 0.35s ease;
+  transition: fill 0.35s ease, stroke 0.25s ease;
 }
 
 #directoryHubSvg .hub-badge-bg {
   fill: var(--hub-badge-bg);
-  stroke: var(--hub-badge-border);
+  stroke: var(--hub-border);
   stroke-width: 0.8;
 }
 
@@ -402,31 +419,38 @@ body.dark-mode .footer-hub {
 
 #directoryHubSvg .hub-qr-box {
   fill: var(--hub-qr-bg);
-  stroke: var(--hub-accent);
+  stroke: var(--hub-border);
   stroke-width: 1;
+  transition: transform 0.2s ease, stroke 0.2s ease;
 }
 
 #directoryHubSvg .hub-logo-ring {
   fill: var(--hub-logo-bg);
-  stroke: var(--hub-accent);
+  stroke: var(--hub-border);
   stroke-width: 0.9;
 }
 
 #directoryHubSvg .hub-btn-bg {
   fill: var(--hub-btn-bg);
-  transition: fill 0.2s ease, transform 0.2s ease;
+  transition: fill 0.2s ease;
 }
 
 #directoryHubSvg .hub-btn-text { fill: var(--hub-btn-text); }
 
-/* Hover & Active feedback on SVG cards and buttons */
+/* Hover scale & lift matching existing cards/buttons */
 #directoryHubSvg .hub-card {
+  transform-box: fill-box;
+  transform-origin: center;
   transition: transform 0.25s ease;
+}
+
+#directoryHubSvg .hub-card:hover {
+  transform: translateY(-3px) scale(1.015);
 }
 
 #directoryHubSvg .hub-card:hover .hub-card-bg,
 #directoryHubSvg .hub-card:hover .hub-group-bg {
-  stroke: var(--hub-accent);
+  stroke: var(--hub-hover-border);
 }
 
 #directoryHubSvg .hub-qr-hit,
@@ -434,6 +458,15 @@ body.dark-mode .footer-hub {
 #directoryHubSvg .hub-copy-hit {
   cursor: pointer;
   outline: none;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.2s ease;
+}
+
+#directoryHubSvg .hub-open-hit:hover,
+#directoryHubSvg .hub-copy-hit:hover,
+#directoryHubSvg .hub-qr-hit:hover {
+  transform: scale(1.06);
 }
 
 #directoryHubSvg .hub-open-hit:hover .hub-btn-bg,
@@ -442,11 +475,11 @@ body.dark-mode .footer-hub {
 }
 
 #directoryHubSvg .hub-qr-hit:hover .hub-qr-box {
-  stroke-width: 1.8;
+  stroke: var(--hub-hover-border);
 }
 
-#directoryHubSvg .is-pressed .hub-btn-bg {
-  fill: var(--hub-btn-hover);
+#directoryHubSvg .is-pressed {
+  transform: scale(0.97);
 }
 
 /* QR Popup Modal */
@@ -475,10 +508,10 @@ body.dark-mode .footer-hub {
   max-width: 340px;
   background: var(--bg-color, #ffffff);
   color: var(--text-color, #000000);
-  border: 1px solid #C49102;
-  border-radius: 22px;
+  border: 1px solid rgba(196, 145, 2, 0.45);
+  border-radius: 20px;
   padding: 18px;
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
   text-align: left;
 }
 
@@ -505,7 +538,7 @@ body.dark-mode .footer-hub {
 .qr-modal-close {
   background: transparent;
   color: var(--text-color, #000000);
-  border: 1px solid rgba(196, 145, 2, 0.45);
+  border: 1px solid rgba(196, 145, 2, 0.4);
   border-radius: 50%;
   width: 32px;
   height: 32px;
@@ -516,8 +549,8 @@ body.dark-mode .footer-hub {
 .qr-modal-stage {
   margin-top: 14px;
   background: #ffffff;
-  border: 1px solid rgba(196, 145, 2, 0.35);
-  border-radius: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 14px;
   padding: 14px;
   min-height: 220px;
   display: flex;
@@ -556,6 +589,12 @@ body.dark-mode .footer-hub {
   text-decoration: none;
   cursor: pointer;
   border: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.qr-btn-primary:hover,
+.qr-btn-secondary:hover {
+  transform: scale(1.03);
 }
 
 .qr-btn-primary {
@@ -587,7 +626,7 @@ body.dark-mode .footer-hub {
   font-weight: bold;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
 }
-/* --- Footer Directory Hub အဆုံး --- */
+/* --- Footer Hub အဆုံး --- */
 
 /* နှိပ်လိုက်ရင် အဝါရောင်အဖျော့ ပေါ်ရန် အစ */
 * {
