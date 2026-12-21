@@ -62,8 +62,8 @@
         color: '#1877F2',
         icon: 'facebook',
         items: [
-          { key: 'facebook-page', title: 'ဖေ့ဘွတ် ပေ့', url: 'https://www.facebook.com/share/1GGdiTWtre/', qrWebp: '' },
-          { key: 'facebook-account', title: 'ဖေ့ဘွတ် အကောင့်', url: 'https://www.facebook.com/share/16rVjC1mpj/', qrWebp: '' }
+          { key: 'facebook-page', title: 'ဖေ့ဘွတ် ပေ့', url: 'https://www.facebook.com/share/1GGdiTWtre/', qrWebp: 'facebook-page.webp' },
+          { key: 'facebook-account', title: 'ဖေ့ဘွတ် အကောင့်', url: 'https://www.facebook.com/share/16rVjC1mpj/', qrWebp: 'facebook-account.webp' }
         ]
       }
     ],
