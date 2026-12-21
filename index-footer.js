@@ -80,7 +80,7 @@
         label: 'MIRROR WEBSITE',
         value: 'hokehmanakyoeshi.github.io',
         url: 'https://hokehmanakyoeshi.github.io',
-        logoWebp: ''
+        logoWebp: 'hoke-logo-webp.webp'
       }
     ],
     contacts: [
