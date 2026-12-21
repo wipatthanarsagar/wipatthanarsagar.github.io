@@ -47,13 +47,13 @@
             key: 'viber-channel',
             title: 'ချန်နယ်',
             url: 'https://invite.viber.com/?g2=AQA7PqGPA548LlTqfmPfwzlOOhgOMTw%2BE76FfEJOz7%2B4BS%2Bj%2F9B4OtYtk0mIDYok',
-            qrWebp: ''
+            qrWebp: 'viber-channel.webp'
           },
           {
             key: 'viber-group',
             title: 'အဖွဲ့',
             url: 'https://invite.viber.com/?g2=AQApd3XSF9rL8lUBCh1acjSKoxJ7R3gBPle%2FU8E6RNfLO0Wj99LapV7dVI3nOnwt',
-            qrWebp: ''
+            qrWebp: 'viber-group.webp'
           }
         ]
       },
