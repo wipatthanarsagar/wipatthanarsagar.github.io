@@ -28,7 +28,7 @@
         color: '#1C1E26',
         icon: 'tiktok',
         url: 'https://www.tiktok.com/@wipatthanarsagar?_r=1&_t=ZS-99oVGrDu648',
-        qrWebp: ''
+        qrWebp: 'tiktok.webp'
       },
       {
         key: 'youtube-channel',
@@ -37,7 +37,7 @@
         color: '#FF0033',
         icon: 'youtube',
         url: 'https://youtube.com/@wipatthanarsagar?si=Owclg8kcN0oYGdr7',
-        qrWebp: ''
+        qrWebp: 'youtube.webp'
       }
     ],
     groups: [
@@ -46,9 +46,9 @@
         color: '#0088CC',
         icon: 'telegram',
         items: [
-          { key: 'telegram-channel', title: 'ချန်နယ်', url: 'https://t.me/wipatthanarsagar', qrWebp: '' },
-          { key: 'telegram-group', title: 'အဖွဲ့', url: 'https://t.me/wipatthanarsagarcommunity', qrWebp: '' },
-          { key: 'telegram-account', title: 'အကောင့်', url: 'https://t.me/PhyoKyawHtat', qrWebp: '' }
+          { key: 'telegram-channel', title: 'ချန်နယ်', url: 'https://t.me/wipatthanarsagar', qrWebp: 'telegram-channel.webp' },
+          { key: 'telegram-group', title: 'အဖွဲ့', url: 'https://t.me/wipatthanarsagarcommunity', qrWebp: 'telegram-group.webp' },
+          { key: 'telegram-account', title: 'အကောင့်', url: 'https://t.me/PINNYARWARA', qrWebp: 'telegram-account.webp' }
         ]
       },
       {
@@ -56,8 +56,8 @@
         color: '#7360F2',
         icon: 'viber',
         items: [
-          { key: 'viber-channel', title: 'ချန်နယ်', url: 'https://invite.viber.com/?g2=AQA7PqGPA548LlTqfmPfwzlOOhgOMTw%2BE76FfEJOz7%2B4BS%2Bj%2F9B4OtYtk0mIDYok', qrWebp: '' },
-          { key: 'viber-group', title: 'အဖွဲ့', url: 'https://invite.viber.com/?g2=AQApd3XSF9rL8lUBCh1acjSKoxJ7R3gBPle%2FU8E6RNfLO0Wj99LapV7dVI3nOnwt', qrWebp: '' }
+          { key: 'viber-channel', title: 'ချန်နယ်', url: 'https://invite.viber.com/?g2=AQA7PqGPA548LlTqfmPfwzlOOhgOMTw%2BE76FfEJOz7%2B4BS%2Bj%2F9B4OtYtk0mIDYok', qrWebp: 'viber-channel.webp' },
+          { key: 'viber-group', title: 'အဖွဲ့', url: 'https://invite.viber.com/?g2=AQApd3XSF9rL8lUBCh1acjSKoxJ7R3gBPle%2FU8E6RNfLO0Wj99LapV7dVI3nOnwt', qrWebp: 'viber-group.webp' }
         ]
       },
       {
@@ -65,14 +65,14 @@
         color: '#1877F2',
         icon: 'facebook',
         items: [
-          { key: 'facebook-page', title: 'ဖေ့ဘွတ် ပေ့', url: 'https://www.facebook.com/share/1GGdiTWtre/', qrWebp: '' },
-          { key: 'facebook-account', title: 'ဖေ့ဘွတ် အကောင့်', url: 'https://www.facebook.com/share/16rVjC1mpj/', qrWebp: '' }
+          { key: 'facebook-page', title: 'ဖေ့ဘွတ် ပေ့', url: 'https://www.facebook.com/share/1GGdiTWtre/', qrWebp: 'facebook-page.webp' },
+          { key: 'facebook-account', title: 'ဖေ့ဘွတ် အကောင့်', url: 'https://www.facebook.com/share/16rVjC1mpj/', qrWebp: 'facebook-account.webp' }
         ]
       }
     ],
     websites: [
       { key: 'primary-website', label: 'PRIMARY WEBSITE', value: 'wipatthanarsagar.github.io', url: 'https://wipatthanarsagar.github.io', logoWebp: LOGO_URL },
-      { key: 'mirror-website', label: 'MIRROR WEBSITE', value: 'hokehmanakyoeshi.github.io', url: 'https://hokehmanakyoeshi.github.io', logoWebp: '' }
+      { key: 'mirror-website', label: 'MIRROR WEBSITE', value: 'hokehmanakyoeshi.github.io', url: 'https://hokehmanakyoeshi.github.io', logoWebp: 'hoke-logo-webp.webp' }
     ],
     contacts: [
       { key: 'phone', label: 'PHONE NUMBER', value: '၀၉ ၈၈၄ ၆၆၄ ၆၄၇ · 09 884 664 647', copyValue: '09884664647', icon: '☎' },
