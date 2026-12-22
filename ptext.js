@@ -816,8 +816,67 @@ content: `
 
 
 `},
+   {
+        id: "bpaper-b3-t2.1-1.1-1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "မြင်သိစိတ်",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: `
+`},
+   {
+        id: "bpaper-b3-t2.1-1.1-2", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ကြားသိစိတ်",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: `
+`},
+
+{
+        id: "bpaper-b3-t2.1-1.1-3", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အနံ့သိစိတ်",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: `
 
 
+`},
+
+{
+        id: "bpaper-b3-t2.1-1.1-4", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အရသာသိစိတ်",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: `
+
+
+`},
+
+{
+        id: "bpaper-b3-t2.1-1.1-5", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ထိသိစိတ်",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: `
+
+
+`},
+   
+   {
+        id: "bpaper-b3-t2.1-1.1-6", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ကြံတွေးသိစိတ်",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: `
+
+
+`},
+   
    {
         id: "bpaper-b3-t2.1-1.2", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "ရွတ်ပါ၊ကြည့်ပါ",
