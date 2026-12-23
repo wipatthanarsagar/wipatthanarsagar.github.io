@@ -1,8 +1,9 @@
 'use strict';
 
-// 🌟 ptext.js နှင့် ptext1.js ထဲက စာသား Array များကို Import လုပ်ပါတယ်
-import { ptextChapters } from './ptext.js';
-import { ptextChapters1 } from './ptext1.js';
+// 🌟 papertext.js, papertext1.js နှင့် papertext2.js ထဲက စာသား Array များကို Import လုပ်ပါတယ်
+import { ptextChapters } from './papertext.js';
+import { ptextChapters1 } from './papertext1.js';
+import { ptextChapters2 } from './papertext2.js';
 
 /* == GLOBAL STATE == */
 let currentLineHeight = 2.0;
@@ -23,10 +24,11 @@ function buildSemanticParagraphs() {
 
     if (tocList) tocList.innerHTML = ''; // မာတိကာအဟောင်းကို ရှင်းထုတ်ခြင်း
 
-    // 🌟 ptext.js ကော ptext1.js ကပါ Array များကို စုစည်းပေါင်းစပ်ခြင်း (မရှိခဲ့လျှင်လည်း Error မတက်အောင် ကာကွယ်ထားပါသည်)
+    // 🌟 papertext.js, papertext1.js နှင့် papertext2.js က Array များကို စုစည်းပေါင်းစပ်ခြင်း (မရှိခဲ့လျှင်လည်း Error မတက်အောင် ကာကွယ်ထားပါသည်)
     const chaptersPart1 = typeof ptextChapters !== 'undefined' ? ptextChapters : [];
     const chaptersPart2 = typeof ptextChapters1 !== 'undefined' ? ptextChapters1 : [];
-    const allChapters = [...chaptersPart1, ...chaptersPart2];
+    const chaptersPart3 = typeof ptextChapters2 !== 'undefined' ? ptextChapters2 : [];
+    const allChapters = [...chaptersPart1, ...chaptersPart2, ...chaptersPart3];
     
     allChapters.forEach((chapter) => {
         // --- ၁။ HTML အတွင်း Section နှင့် ခေါင်းစဉ် (H1/H2/H3) ၊ အသံဖွင့်ခလုတ်ကို Dynamic ဆောက်ခြင်း ---
