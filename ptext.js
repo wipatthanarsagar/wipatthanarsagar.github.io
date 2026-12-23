@@ -61,17 +61,16 @@ content: `
    
   {
         id: "bpaper-b3-t1-1.4", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "မဂ္ဂသစ္စ",
+        title: "မဂ္ဂသစ္စာ",
         audio: "",
         tocClass: "sub-title",
         headerTag: "h2", 
 content: ` 
 `},
 
-
-   {
+{
         id: "bpaper-b3-t1-1.5", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "ဥဒယဗ္ဗယဉာဏ် အကျယ်ပြခြင်း",
+        title: "၁-သုတမယဉာဏ် အကျယ်ပြခြင်း",
         audio: "",
         tocClass: "sub-title",
         headerTag: "h2", 
@@ -79,13 +78,182 @@ content: `
 `},
 
    {
+        id: "bpaper-b3-t1-1.5-1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ဒုတိယအခန်း",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: ` 
+`},
+
+   {
+        id: "bpaper-b3-t1-1.5-2", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "တတိယအခန်း",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: ` 
+`},
+   {
+        id: "bpaper-b3-t1-1.5-3", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "စတုတ္ထအခန်း",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: ` 
+`},
+   
+    {
         id: "bpaper-b3-t1-1.6", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "ဘင်္ဂါနုပဿနာဉာဏ် အကျယ်ပြခြင်း",
+        title: "၂-သီလမယဉာဏ် အကျယ်ပြခြင်း",
         audio: "",
         tocClass: "sub-title",
         headerTag: "h2", 
 content: ` 
 `},
+
+
+  {
+        id: "bpaper-b3-t1-1.7", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "၃-သမထဘာဝနာမယဉာဏ် အကျယ်ပြခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ` 
+`},
+     
+{
+        id: "bpaper-b3-t1-1.8", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "၄-ဓမ္မဋ္ဌိတိဉာဏ် အကျယ်ပြခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ` 
+`},
+
+{
+        id: "bpaper-b3-t1-1.8", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "၅-သမ္မသနဉာဏ် အကျယ်ပြခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ` 
+`},
+
+
+
+   {
+        id: "bpaper-b3-t1-1.9", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "၆-ဥဒယဗ္ဗယဉာဏ် အကျယ်ပြခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ` 
+`},
+
+   {
+        id: "bpaper-b3-t1-1.10", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "၇-ဘင်္ဂါနုပဿနာဉာဏ် အကျယ်ပြခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ` 
+`},
+
+   {
+        id: "bpaper-b3-t1-1.11", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "၈-အာဒီနဝဉာဏ် အကျယ်ပြခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ` 
+`},
+
+   
+{
+        id: "bpaper-b3-t1-1.12", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "၉-သင်္ခါရုပေက္ခာဉာဏ် အကျယ်ပြခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ` 
+`},
+   
+{
+        id: "bpaper-b3-t1-1.13", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "၁၀-ဂေါတြဘူဉာဏ် အကျယ်ပြခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ` 
+`},
+   
+{
+        id: "bpaper-b3-t1-1.14", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "၁၁-မဂ်ဉာဏ် အကျယ်ပြခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ` 
+`},
+   
+{
+        id: "bpaper-b3-t1-1.15", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "၁၂-ဖိုလ်ဉာဏ် အကျယ်ပြခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ` 
+`},
+
+   
+   
+{
+        id: "bpaper-b3-t1-1.16", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "၁၃-ဝိမုတ္တိဉာဏ် အကျယ်ပြခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ` 
+`},
+
+   
+{
+        id: "bpaper-b3-t1-1.17", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "၁၄-ပစ္စဝေက္ခဏာဉာဏ် အကျယ်ပြခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ` 
+`},
+{
+        id: "bpaper-b3-t1-1.18", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "၁၅-ဝတ္ထုနာနတ္တဉာဏ် အကျယ်ပြခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ` 
+`},
+   
+{
+        id: "bpaper-b3-t1-1.19", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "၁၆-ဂေါစရနာနတ္တဉာဏ် အကျယ်ပြခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ` 
+`},
+{
+        id: "bpaper-b3-t1-1.20", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "၁၇-စရိယာနာနတ္တဉာဏ် အကျယ်ပြခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ` 
+`},
+
+
+
 
    {
         id: "bpaper-b3-t1-1.7", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
