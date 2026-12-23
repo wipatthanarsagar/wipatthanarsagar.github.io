@@ -1,5 +1,5 @@
 // 🌟 papertext1.js
-export const papertextChapters1 = [
+export const ptextChapters1 = [
 
 
 
