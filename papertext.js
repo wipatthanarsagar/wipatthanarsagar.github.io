@@ -141,7 +141,7 @@ content: `
 `},
 
 {
-        id: "bpaper-b3-t1-1.8", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        id: "bpaper-b3-t1-1.9", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "၅-သမ္မသနဉာဏ် အကျယ်ပြခြင်း",
         audio: "",
         tocClass: "sub-title",
@@ -154,7 +154,7 @@ content: `
 
 
    {
-        id: "bpaper-b3-t1-1.9", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        id: "bpaper-b3-t1-1.10", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "၆-ဥဒယဗ္ဗယဉာဏ် အကျယ်ပြခြင်း",
         audio: "",
         tocClass: "sub-title",
@@ -165,7 +165,7 @@ content: `
 `},
 
    {
-        id: "bpaper-b3-t1-1.10", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        id: "bpaper-b3-t1-1.11", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "၇-ဘင်္ဂါနုပဿနာဉာဏ် အကျယ်ပြခြင်း",
         audio: "",
         tocClass: "sub-title",
@@ -176,7 +176,7 @@ content: `
 `},
 
    {
-        id: "bpaper-b3-t1-1.11", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        id: "bpaper-b3-t1-1.12", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "၈-အာဒီနဝဉာဏ် အကျယ်ပြခြင်း",
         audio: "",
         tocClass: "sub-title",
@@ -188,7 +188,7 @@ content: `
 
    
 {
-        id: "bpaper-b3-t1-1.12", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        id: "bpaper-b3-t1-1.13", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "၉-သင်္ခါရုပေက္ခာဉာဏ် အကျယ်ပြခြင်း",
         audio: "",
         tocClass: "sub-title",
@@ -199,7 +199,7 @@ content: `
 `},
    
 {
-        id: "bpaper-b3-t1-1.13", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        id: "bpaper-b3-t1-1.14", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "၁၀-ဂေါတြဘူဉာဏ် အကျယ်ပြခြင်း",
         audio: "",
         tocClass: "sub-title",
@@ -210,7 +210,7 @@ content: `
 `},
    
 {
-        id: "bpaper-b3-t1-1.14", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        id: "bpaper-b3-t1-1.15", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "၁၁-မဂ်ဉာဏ် အကျယ်ပြခြင်း",
         audio: "",
         tocClass: "sub-title",
@@ -221,7 +221,7 @@ content: `
 `},
    
 {
-        id: "bpaper-b3-t1-1.15", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        id: "bpaper-b3-t1-1.16", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "၁၂-ဖိုလ်ဉာဏ် အကျယ်ပြခြင်း",
         audio: "",
         tocClass: "sub-title",
@@ -234,7 +234,7 @@ content: `
    
    
 {
-        id: "bpaper-b3-t1-1.16", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        id: "bpaper-b3-t1-1.17", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "၁၃-ဝိမုတ္တိဉာဏ် အကျယ်ပြခြင်း",
         audio: "",
         tocClass: "sub-title",
@@ -246,7 +246,7 @@ content: `
 
    
 {
-        id: "bpaper-b3-t1-1.17", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        id: "bpaper-b3-t1-1.18", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "၁၄-ပစ္စဝေက္ခဏာဉာဏ် အကျယ်ပြခြင်း",
         audio: "",
         tocClass: "sub-title",
@@ -258,7 +258,7 @@ content: `
 
    
 {
-        id: "bpaper-b3-t1-1.18", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        id: "bpaper-b3-t1-1.19", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "၁၅-ဝတ္ထုနာနတ္တဉာဏ် အကျယ်ပြခြင်း",
         audio: "",
         tocClass: "sub-title",
@@ -269,7 +269,7 @@ content: `
 `},
    
 {
-        id: "bpaper-b3-t1-1.19", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        id: "bpaper-b3-t1-1.20", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "၁၆-ဂေါစရနာနတ္တဉာဏ် အကျယ်ပြခြင်း",
         audio: "",
         tocClass: "sub-title",
@@ -280,7 +280,7 @@ content: `
 `},
    
 {
-        id: "bpaper-b3-t1-1.20", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        id: "bpaper-b3-t1-1.21", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "၁၇-စရိယာနာနတ္တဉာဏ် အကျယ်ပြခြင်း",
         audio: "",
         tocClass: "sub-title",
@@ -294,7 +294,7 @@ content: `
 
 
    {
-        id: "bpaper-b3-t1-1.7", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        id: "bpaper-b3-t1-1.22", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "သတိပဋ္ဌာနကထာ",
         audio: "",
         tocClass: "sub-title",
@@ -304,7 +304,7 @@ content: `
 
 
    {
-        id: "bpaper-b3-t1-1.8", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        id: "bpaper-b3-t1-1.23", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "ဝိပဿနာကထာ",
         audio: "",
         tocClass: "sub-title",
