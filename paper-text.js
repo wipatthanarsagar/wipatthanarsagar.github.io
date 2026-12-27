@@ -4,6 +4,8 @@
 import { ptextChapters } from './papertext.js';
 import { ptextChapters1 } from './papertext1.js';
 import { ptextChapters2 } from './papertext2.js';
+import { ptextChapters3 } from './papertext3.js';
+
 
 /* == GLOBAL STATE == */
 let currentLineHeight = 2.0;
@@ -28,7 +30,9 @@ function buildSemanticParagraphs() {
     const chaptersPart1 = typeof ptextChapters !== 'undefined' ? ptextChapters : [];
     const chaptersPart2 = typeof ptextChapters1 !== 'undefined' ? ptextChapters1 : [];
     const chaptersPart3 = typeof ptextChapters2 !== 'undefined' ? ptextChapters2 : [];
-    const allChapters = [...chaptersPart1, ...chaptersPart2, ...chaptersPart3];
+ const chaptersPart4 = typeof ptextChapters3 !== 'undefined' ? ptextChapters3 : [];
+ 
+    const allChapters = [...chaptersPart1, ...chaptersPart2, ...chaptersPart3, ...chaptersPart4];
     
     allChapters.forEach((chapter) => {
         // --- ၁။ HTML အတွင်း Section နှင့် ခေါင်းစဉ် (H1/H2/H3) ၊ အသံဖွင့်ခလုတ်ကို Dynamic ဆောက်ခြင်း ---
