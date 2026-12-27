@@ -1,9 +1,8 @@
+// 🌟 papertext2.js
+export const ptextChapters3 = [
 
 
-
-
-
-[
+   
    {
         id: "bpaper-b3-t5", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
         title: "အဆင့်ဆင့် ရှုမှတ်ရမည့် ပုံစံ(အကျဉ်းပြခြင်း)",
