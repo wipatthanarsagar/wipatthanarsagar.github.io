@@ -388,6 +388,128 @@ content: `
 content: `
 `},
 
+
+
+
+
+   {
+        id: "bpaper-b3-t5", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အဆင့်ဆင့် ရှုမှတ်ရမည့် ပုံစံ(အကျဉ်းပြခြင်း)",
+        audio: "",
+        tocClass: "main-title",
+        headerTag: "h1", 
+content: ``},
+   
+
+{
+        id: "bpaper-b3-t5-1.1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အခြေခံရွတ်သည့်အဆင့်",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
+
+
+
+
+{
+        id: "bpaper-b3-t5-1.2", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ပျက်ခြင်းကိုကြည့်သည့်အဆင့်",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
+
+
+
+
+
+{
+        id: "bpaper-b3-t5-1.3", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အနိစ္စကို ကြည့်သည့်အဆင့်",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
+
+
+
+
+
+
+
+   {
+        id: "bpaper-b3-t5.1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အဆင့်ဆင့် ရှုမှတ်ရမည့် ပုံစံ(အကျယ်ပြခြင်း)",
+        audio: "",
+        tocClass: "main-title",
+        headerTag: "h1", 
+content: ``},
+
+
+{
+        id: "bpaper-b3-t5.1-1.1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အခြေခံ ရွတ်တဲ့ အဆင့်",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
+
+{
+        id: "bpaper-b3-t5.1-1.1-1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "တရားရှုမှတ်ခြင်းကို စတင် ပြုလုပ်မဲ့သူသည် အခြေခံ အဆင့်ကို ကျွမ်းကျင်အောင် အရင်ရှုမှတ်ရမည်",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: ``},
+
+
+   
+{
+        id: "bpaper-b3-t5.1-1.2", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ပျက်ခြင်းကို ကြည့်တဲ့ အဆင့်",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
+
+
+{
+        id: "bpaper-b3-t5.1-1.2-1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အခြေခံအဆင့်ကို ကျွမ်းကျင်စွာ ရှုမှတ်နိုင်လျှင် ပျက်ခြင်းကို ကြည့်တဲ့ အဆင့်ကို ရှုမှတ်ရမည်",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: ``},
+
+
+
+{
+        id: "bpaper-b3-t5.1-1.3", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အနိစ္စကို ကြည့်တဲ့ အဆင့်",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
+
+
+
+{
+        id: "bpaper-b3-t5.1-1.3-1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ပျက်ခြင်းကို ကြည့်တဲ့ အဆင့်ကို ကျွမ်းကျင်စွာ ရှုမှတ်နိုင်လျှင် အနိစ္စကို ကြည့်တဲ့ အဆင့်ကို ရှုမှတ်ရမည်",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: ``},
+
+
+
+
+
+
+
+
+   
    
    {
         id: "bpaper-b3-t3", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
@@ -582,117 +704,6 @@ content: ``},
 content: ``},
    
 
-   
-
-   {
-        id: "bpaper-b3-t5", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "အဆင့်ဆင့် ရှုမှတ်ရမည့် ပုံစံ(အကျဉ်းပြခြင်း)",
-        audio: "",
-        tocClass: "main-title",
-        headerTag: "h1", 
-content: ``},
-   
-
-{
-        id: "bpaper-b3-t5-1.1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "အခြေခံရွတ်သည့်အဆင့်",
-        audio: "",
-        tocClass: "sub-title",
-        headerTag: "h2", 
-content: ``},
-
-
-
-
-{
-        id: "bpaper-b3-t5-1.2", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "ပျက်ခြင်းကိုကြည့်သည့်အဆင့်",
-        audio: "",
-        tocClass: "sub-title",
-        headerTag: "h2", 
-content: ``},
-
-
-
-
-
-{
-        id: "bpaper-b3-t5-1.3", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "အနိစ္စကို ကြည့်သည့်အဆင့်",
-        audio: "",
-        tocClass: "sub-title",
-        headerTag: "h2", 
-content: ``},
-
-
-
-
-
-
-
-   {
-        id: "bpaper-b3-t5.1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "အဆင့်ဆင့် ရှုမှတ်ရမည့် ပုံစံ(အကျယ်ပြခြင်း)",
-        audio: "",
-        tocClass: "main-title",
-        headerTag: "h1", 
-content: ``},
-
-
-{
-        id: "bpaper-b3-t5.1-1.1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "အခြေခံ ရွတ်တဲ့ အဆင့်",
-        audio: "",
-        tocClass: "sub-title",
-        headerTag: "h2", 
-content: ``},
-
-{
-        id: "bpaper-b3-t5.1-1.1-1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "တရားရှုမှတ်ခြင်းကို စတင် ပြုလုပ်မဲ့သူသည် အခြေခံ အဆင့်ကို ကျွမ်းကျင်အောင် အရင်ရှုမှတ်ရမည်",
-        audio: "",
-        tocClass: "title",
-        headerTag: "h3", 
-content: ``},
-
-
-   
-{
-        id: "bpaper-b3-t5.1-1.2", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "ပျက်ခြင်းကို ကြည့်တဲ့ အဆင့်",
-        audio: "",
-        tocClass: "sub-title",
-        headerTag: "h2", 
-content: ``},
-
-
-{
-        id: "bpaper-b3-t5.1-1.2-1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "အခြေခံအဆင့်ကို ကျွမ်းကျင်စွာ ရှုမှတ်နိုင်လျှင် ပျက်ခြင်းကို ကြည့်တဲ့ အဆင့်ကို ရှုမှတ်ရမည်",
-        audio: "",
-        tocClass: "title",
-        headerTag: "h3", 
-content: ``},
-
-
-
-{
-        id: "bpaper-b3-t5.1-1.3", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "အနိစ္စကို ကြည့်တဲ့ အဆင့်",
-        audio: "",
-        tocClass: "sub-title",
-        headerTag: "h2", 
-content: ``},
-
-
-
-{
-        id: "bpaper-b3-t5.1-1.3-1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "ပျက်ခြင်းကို ကြည့်တဲ့ အဆင့်ကို ကျွမ်းကျင်စွာ ရှုမှတ်နိုင်လျှင် အနိစ္စကို ကြည့်တဲ့ အဆင့်ကို ရှုမှတ်ရမည်",
-        audio: "",
-        tocClass: "title",
-        headerTag: "h3", 
-content: ``},
 
 
 
