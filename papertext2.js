@@ -403,7 +403,7 @@ content: ``},
 
 {
         id: "bpaper-b3-t5-1.1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "အခြေခံရွတ်သည့်အဆင့်",
+        title: "အခြေခံ ရွတ်တဲ့ အဆင့်",
         audio: "",
         tocClass: "sub-title",
         headerTag: "h2", 
@@ -414,7 +414,7 @@ content: ``},
 
 {
         id: "bpaper-b3-t5-1.2", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "ပျက်ခြင်းကိုကြည့်သည့်အဆင့်",
+        title: "ပျက်ခြင်းကို ကြည့်တဲ့ အဆင့်",
         audio: "",
         tocClass: "sub-title",
         headerTag: "h2", 
@@ -426,7 +426,7 @@ content: ``},
 
 {
         id: "bpaper-b3-t5-1.3", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "အနိစ္စကို ကြည့်သည့်အဆင့်",
+        title: "အနိစ္စကို ကြည့်တဲ့ အဆင့်",
         audio: "",
         tocClass: "sub-title",
         headerTag: "h2", 
@@ -521,7 +521,7 @@ content: ``},
    
    {
         id: "bpaper-b3-t3-1.1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "ဖြစ်ပျက် အဆင့်",
+        title: "အခြေခံ ရွတ်တဲ့ အဆင့်၏ အသက်ရှူသွင်း၊ အသက်ရှူထုတ်ခြင်း",
         audio: "",
         tocClass: "sub-title",
         headerTag: "h2", 
@@ -531,13 +531,20 @@ content: ``},
 
 {
         id: "bpaper-b3-t3-1.2", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "အနိစ္စ အဆင့်",
+        title: "ပျက်ခြင်းကို ကြည့်တဲ့ အဆင့်၏ အသက်ရှူသွင်း၊ အသက်ရှူထုတ်ခြင်း",
         audio: "",
         tocClass: "sub-title",
         headerTag: "h2", 
 content: ``},
 
 
+{
+        id: "bpaper-b3-t3-1.3", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အနိစ္စကို ကြည့်တဲ့ အဆင့်၏ အသက်ရှူသွင်း၊ အသက်ရှူထုတ်ခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
 
 
 
@@ -555,7 +562,7 @@ content: ``},
 
 {
         id: "bpaper-b3-t3.1-1.1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "ဖြစ်ပျက် အဆင့်",
+        title: "အခြေခံ ရွတ်တဲ့ အဆင့်၏ အသက်ရှူသွင်း၊ အသက်ရှူထုတ်ခြင်း",
         audio: "",
         tocClass: "sub-title",
         headerTag: "h2", 
@@ -607,7 +614,7 @@ content: ``},
 
 {
         id: "bpaper-b3-t3.1-1.2", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
-        title: "အနိစ္စ အဆင့်",
+        title: "ပျက်ခြင်းကို ကြည့်တဲ့ အဆင့်၏ အသက်ရှူသွင်း၊ အသက်ရှူထုတ်ခြင်း",
         audio: "",
         tocClass: "sub-title",
         headerTag: "h2", 
@@ -641,6 +648,13 @@ content: ``},
 content: ``},
 
 
+{
+        id: "bpaper-b3-t3.1-1.3", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အနိစ္စကို ကြည့်တဲ့ အဆင့်၏ အသက်ရှူသွင်း၊ အသက်ရှူထုတ်ခြင်း",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
 
 
 
