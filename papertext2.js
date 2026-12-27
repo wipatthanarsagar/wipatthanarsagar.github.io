@@ -396,28 +396,24 @@ content: `
         tocClass: "main-title",
         headerTag: "h1", 
 content: ``},
-
-ဖြစ်ပျက်အဆင့်
-
-ရှူသွင်းနေချိန်ကြည့်ပါ
-
-
-ရှူထုတ်ပြီးရင် ရွတ်ပါ
-
-
-ရွတ်ပြီးတာနဲ့ ဖြစ်ခြင်း၊ ပျက်ခြင်းကို ကြည့်လို့ရပါတယ်
+   
+   {
+        id: "bpaper-b3-t3-1.1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ဖြစ်ပျက် အဆင့်",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
 
 
-ဖြစ်ခြင်းပျက်ခြင်းကို ကြည့်ပြီးတာနဲ့ အသက်ရှူသွင်း၊ အသက်ရှူထုတ် လုပ်ပါ
 
-
-အနိစ္စ အဆင့်
-
-အသက်ရှူသွင်းနေချိန်မှာ ကြည့် ဆင်ခြင်ပါ
-
-အသက်ရှူထုတ်ပြီးရင် သေ လို့ စိတ်နဲ့ရွတ်ပါ
-
-စိတ်နဲ့ ရွတ်ပြီးရင် အသက်ရှူသွင်း၊ အသက်ရှူထုတ်လုပ်လိုက်ပါ
+{
+        id: "bpaper-b3-t3-1.2", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အနိစ္စ အဆင့်",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
 
 
 
@@ -432,6 +428,94 @@ content: ``},
         audio: "",
         tocClass: "main-title",
         headerTag: "h1", 
+content: ``},
+
+
+{
+        id: "bpaper-b3-t3.1-1.1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ဖြစ်ပျက် အဆင့်",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
+
+
+
+   {
+        id: "bpaper-b3-t3.1-1.1-1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အသက်ရှူသွင်းပါ၊ ရှူသွင်းနေချိန်ကြည့်ပါ",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: ``},
+
+
+
+
+   {
+        id: "bpaper-b3-t3.1-1.1-2", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အသက်ရှူထုတ်ပါ၊ အသက်ရှူထုတ်ပြီးရင် စိတ်နဲ့ရွတ်ပါ",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: ``},
+
+
+
+{
+        id: "bpaper-b3-t3.1-1.1-3", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ရွတ်ပြီးတာနဲ့ ဖြစ်ခြင်း၊ ပျက်ခြင်းကို ကြည့်ပါ",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: ``},
+
+
+   
+{
+        id: "bpaper-b3-t3.1-1.1-4", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ဖြစ်ခြင်းပျက်ခြင်းကို ကြည့်ပြီးတာနဲ့ အသက်ရှူသွင်း၊ အသက်ရှူထုတ် လုပ်ပါ",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: ``},
+
+
+
+
+{
+        id: "bpaper-b3-t3.1-1.2", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အနိစ္စ အဆင့်",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
+
+
+
+   {
+        id: "bpaper-b3-t3.1-1.2-1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အသက်ရှူသွင်းပါ၊ အသက်ရှူသွင်းနေချိန်မှာ ကြည့် ဆင်ခြင်ပါ",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: ``},
+
+   {
+        id: "bpaper-b3-t3.1-1.2-2", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အသက်ရှူထုတ်ပါ၊ အသက်ရှူထုတ်ပြီးရင် "သေ" လို့ စိတ်နဲ့ရွတ်ပါ",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
+content: ``},
+   
+
+{
+        id: "bpaper-b3-t3.1-1.2-3", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "စိတ်နဲ့ ရွတ်ပြီးရင် အသက်ရှူသွင်း၊ အသက်ရှူထုတ်လုပ်ပါ",
+        audio: "",
+        tocClass: "title",
+        headerTag: "h3", 
 content: ``},
 
 
