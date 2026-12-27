@@ -530,6 +530,23 @@ content: ``},
         headerTag: "h1", 
 content: ``},
 
+   {
+        id: "bpaper-b3-t4-1.1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ညဘက် စောစောအိပ်ရမယ်၊ နံနက်စောစောထရမယ်",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
+
+
+{
+        id: "bpaper-b3-t4-1.1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အချိန်တိုင်းမှာ တရားရှုမှတ်နေရမယ်",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
+
 
 
 
@@ -547,7 +564,23 @@ content: ``},
         headerTag: "h1", 
 content: ``},
 
+  {
+        id: "bpaper-b3-t4.1-1.1", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "ညဘက် စောစောအိပ်ရမယ်၊ နံနက်စောစောထရမယ်",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
 
+
+{
+        id: "bpaper-b3-t4.1-1.2", // HTML က ID နဲ့ ကွက်တိ တူရပါမယ်
+        title: "အချိန်တိုင်းမှာ တရားရှုမှတ်နေရမယ်",
+        audio: "",
+        tocClass: "sub-title",
+        headerTag: "h2", 
+content: ``},
+   
 
    
 
